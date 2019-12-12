@@ -1,4 +1,4 @@
-# Prezentācija par arduino.
+# Prezentācija par arduino. - https://github.com/Miks420/Arduino/blob/master/Arduino%20Miks%2010.a.pptx
 
 # Arduino.
 
